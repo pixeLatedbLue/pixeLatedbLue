@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/Mumbai-India-30363D?style=flat-square&labelColor=0D1117" alt="Mumbai, India" />
 
 <img src="https://img.shields.io/badge/CodeChef-Gold-30363D?style=flat-square&labelColor=0D1117&logo=codechef" alt="CodeChef Gold" />
-<img src="https://img.shields.io/badge/IEEE-VIT_Member-30363D?style=flat-square&labelColor=0D1117&logo=ieee" alt="IEEE VIT Member" />
+<img src="https://img.shields.io/badge/IEEE-VIT_Member-30363D?style=flat-square&labelColor=0D1117&logo=ieee" alt="ex - IEEE VIT Member" />
 
 <br/><br/>
 
