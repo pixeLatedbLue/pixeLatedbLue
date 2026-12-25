@@ -5,7 +5,7 @@
   <img src="assets/hero-light.svg" width="100%" alt="Naval Agarwal. I build programs that have to decide. The name sits inside a race track lined with blue and yellow cones while a small car follows the racing line.">
 </picture>
 
-<sub>The line around my name is computed, not drawn: it's the minimum-curvature path through a 449 m test track from [Apexline](https://github.com/pixeLatedbLue/Apexline). The car laps it in real time, about 29 seconds.</sub>
+<sub>The line around my name is computed, not drawn: it's the minimum-curvature path through a 450 m test track from [Apexline](https://github.com/pixeLatedbLue/Apexline). The car laps it in real time, about 29 seconds.</sub>
 
 I'm a third-year CSE (AI/ML) student at VIT Vellore. I like problems where a program has to make a call and being wrong costs something: which line to drive, which employee to flag, whether a model's working is real or made up.
 
@@ -41,7 +41,7 @@ An Isolation Forest watches email and USB activity for 1,000 simulated employees
 
 A driverless racing stack in ROS 2: it finds cones, maps the track, plans a path and drives it in Gazebo. The track at the top of this page is one of its test tracks. It has only run in simulation, using a simulator from my Formula Student team.
 
-My favourite bug: the cone map was smeared because each detection was placed using the car's latest position, not where the car was when the photo was taken. Fixing that and two calibration errors cut the simulated position error from 0.74 m to 0.03 m.
+One bug worth telling: the cone map was smeared because each detection was placed using the car's latest position, not where the car was when the photo was taken. Fixing that and two calibration errors cut the simulated position error from 0.74 m to 0.03 m.
 
 ## Also
 
