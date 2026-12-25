@@ -28,8 +28,7 @@ autonomous software for our Formula Student driverless car at **Team Ojas Racing
 the perception, planning and control that has to run in real time, on a real car,
 with nobody touching the wheel.
 
-Away from the team I build a fairly wide mix of things: an LLM robustness research
-framework, a few C++ decision engines, some security tooling, and the occasional web app.
+Away from the team I build a fairly wide mix of things: a few C++ decision engines, some security tooling, and the occasional web app.
 The common thread is that I like problems where the program has to actually *decide*
 something — pick a racing line, flag a risky user, choose which loan to pay off first —
 and where being wrong has a real cost.
@@ -61,25 +60,11 @@ Tighter sensor fusion and SLAM, getting perception to run faster on the Jetson
   models the safety side: the AS state machine, the ASMS / RES / R2D arming sequence, and
   emergency braking. Still being validated on hardware, so it's honestly work in progress.
 
-- **[speed-racer-rl](https://github.com/pixeLatedbLue/speed-racer-rl)** · `C++`
-  A custom 2D racing simulator with a Deep Q-Network agent (libtorch). The car perceives
-  the track through 13 LIDAR-style raycasts (an 18-dimensional state), trains headless,
-  and trained models can be replayed visually with Raylib.
-
 - **[SBG Ellipse N IMU nodes](https://github.com/pixeLatedbLue/sbgSystems-Ellipse-N-IMU)** · `Python · ROS`
   Three ROS nodes — publisher, processing and telemetry — for the SBG Ellipse N IMU that
   feeds the car's autonomous stack.
 
 **ML & AI research**
-
-- **[G0DM0D3](https://github.com/pixeLatedbLue/Self_G0DMODE3)** · `TypeScript`
-  A modular framework for studying how large language models behave at inference time,
-  without any access to their weights. Four composable pieces: AutoTune (context-aware
-  sampling), Parseltongue (character-level input perturbation for red-teaming), STM
-  (output normalization), and ULTRAPLINIAN, which races up to 51 models in parallel and
-  scores them on one metric — plus an EMA feedback loop that learns from ratings.
-  ~3,300 lines of TypeScript, with the full write-up in
-  [PAPER.md](https://github.com/pixeLatedbLue/Self_G0DMODE3/blob/main/PAPER.md).
 
 - **[ML-Assisted Adaptive Cache](https://github.com/pixeLatedbLue/ML-Assisted-Adaptive-Cache-Register-)** · `ML · Systems`
   Most CPUs run one fixed cache configuration no matter what the program is doing. This is
