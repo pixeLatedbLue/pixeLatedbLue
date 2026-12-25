@@ -1,140 +1,168 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/hero-dark-small.svg">
-  <source media="(max-width: 640px)" srcset="assets/hero-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Naval Agarwal. I build programs that have to decide.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/scanner-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/scanner-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/scanner-dark.svg">
+  <img src="assets/scanner-light.svg" width="100%" alt="Naval Agarwal, goods to declare. Animation: eight bags ride a belt through an airport X-ray. Inside: another scanner, a heap of crashed robots, a hidden cheat sheet, needles in a haystack, a race car with no driver, dice, and a locked box that says nice try.">
 </picture>
-
-I'm a third-year CSE (AI/ML) student at VIT Vellore. I like problems where a program has to make a call and being wrong costs something: which conversation to stop, which line to drive, whether a model's working is real or made up.
-
-Most recently I was an AI/ML intern at Newgen Software, where I built a commission-calculation API in Java and Spring Boot.
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/drift2-dark-small.svg">
-  <source media="(max-width: 640px)" srcset="assets/drift2-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/drift2-dark.svg">
-  <img src="assets/drift2-light.svg" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/form-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/form-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/form-dark.svg">
+  <img src="assets/form-light.svg" width="100%" alt="Customs declaration, filled in by hand. Name: Naval Agarwal. Arriving from: VIT Vellore, third year, CSE (AI/ML). Last stop: Newgen Software, AI/ML intern, built their commission API. Occupation: I build programs that say no. Languages spoken: Python. C++, Java and TypeScript under questioning. Purpose of visit: showing off. Length of stay: until you star something. To declare: 1 patent application, filed. 1 paper, accepted, heading into a Springer book. 220 robot crashes, see paper. 1 language model, 81.3% before me, 77.0% after. 1,100+ CodeChef problems, solved, not smuggled. Stamped: let him in.">
 </picture>
 
-## Patent and paper
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/bag-prism-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/bag-prism-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bag-prism-dark.svg">
+  <img src="assets/bag-prism-light.svg" width="100%" alt="PRISM. Patent application filed, no. 202641153012. A bouncer for chatbots. It reads the room and stops a bad conversation before the model ever hears it. Animated X-ray of the bag: a smaller scanner that lets some chat messages through to a chip and drops a bad one in the bin.">
+</picture>
+
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/zip-dark-small.svg"><source media="(max-width: 640px)" srcset="assets/zip-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zip-dark.svg"><img src="assets/zip-light.svg" width="92%" align="middle" alt="Open the bag"></picture></summary>
 
 ### PRISM
 
-**Patent application filed, No. 202641153012**
+A safety gateway for chat assistants. It decides whether a conversation may reach the language model before the model is ever called.
 
-A safety gateway for chat assistants. It decides whether a conversation may reach the language model before the model is ever called. The code stays private because of the patent.
+**Patent application filed, No. 202641153012.** That's also why the code is private.
+
+</details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/prism-dark-small.svg">
-  <source media="(max-width: 640px)" srcset="assets/prism-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/prism-dark.svg">
-  <img src="assets/prism-light.svg" width="100%" alt="Animation: conversations fly towards a rotating prism. It lets some through to the language model and stops the others before they get there.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/bag-robots-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/bag-robots-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bag-robots-dark.svg">
+  <img src="assets/bag-robots-light.svg" width="100%" alt="The robot paper. Accepted at icaa 2027, to appear in springer lncs 17427. Everyone demos the run that worked. I ran mine 690 times and wrote a paper about the room where it dies every single time. Animated X-ray of the bag: a small robot drives across a cluttered room, hits a pillar and the crate jumps, next to a heap of wrecked robots.">
 </picture>
 
-### Stress-testing mobile robots
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/zip-dark-small.svg"><source media="(max-width: 640px)" srcset="assets/zip-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zip-dark.svg"><img src="assets/zip-light.svg" width="92%" align="middle" alt="Open the bag"></picture></summary>
 
-**Paper accepted at ICAA 2027, to appear in Springer LNCS volume 17427**
+### The robot paper
 
 *A Model-Based Development Framework for Scenario-Driven Validation of Autonomous Mobile Robots*
 
-Robots usually get shown doing one good run in one room. I ran mine 690 times in three simulated rooms and kept score. It never got through the cluttered lab, and none of the settings I tried fixed that.
+**Accepted at ICAA 2027, to appear in Springer LNCS volume 17427.**
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/rooms-dark-small.svg">
-  <source media="(max-width: 640px)" srcset="assets/rooms-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rooms-dark.svg">
-  <img src="assets/rooms-light.svg" width="100%" alt="Animation of three simulated tests from the paper. The robot reaches its goal in the empty room and the narrow corridor and crashes in the cluttered lab. Runs passed: 230 of 230, 0 of 230 and 210 of 230.">
-</picture>
+690 simulated runs, three rooms:
 
-<sub>The robot's paths are replayed from the paper's model at double speed. Each mark is one of the 690 runs.</sub>
+| Room | Runs passed |
+|---|---|
+| Empty room | 230 of 230 |
+| Narrow corridor | 210 of 230 |
+| Cluttered lab | 0 of 230 |
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/drift3-dark-small.svg">
-  <source media="(max-width: 640px)" srcset="assets/drift3-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/drift3-dark.svg">
-  <img src="assets/drift3-light.svg" width="100%" alt="">
-</picture>
+In the cluttered lab it crashed 220 times and ran out of time in the other 10. No setting I tried fixed that. The robot in the X-ray is driving a real path from the paper's model, and that's the pillar it really hits.
 
-## Projects
-
-### [NanoReason](https://github.com/pixeLatedbLue/NanoReason)
-
-I fine-tuned Phi-3-mini (3.8B) with QLoRA and GRPO, rewarding it for working that checks out and not only for the right answer. On all 1,319 GSM8K test questions it got worse, from 81.3% to 77.0%, and the repo says so.
+</details>
 
 <a href="https://github.com/pixeLatedbLue/NanoReason">
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/nanoreason-dark-small.svg">
-  <source media="(max-width: 640px)" srcset="assets/nanoreason-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nanoreason-dark.svg">
-  <img src="assets/nanoreason-light.svg" width="100%" alt="Animation: 1,319 stars, one per test question. Training sweeps through and 158 stars go out while 102 light up, so right answers fall from 1,072 to 1,016.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/bag-nano-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/bag-nano-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bag-nano-dark.svg">
+  <img src="assets/bag-nano-light.svg" width="100%" alt="NanoReason. Phi-3-mini, qlora + grpo. A small model that gets paid for showing its working. I attacked my own pay rule, and padding with 1+1=2 earned more than honest maths. Fixed now. Animated X-ray of the bag: a notebook of honest sums and a hidden cheat sheet reading 1+1=2, 2+2=4, 3+3=6.">
 </picture>
 </a>
 
-<sub>Each star is one test question.</sub>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/zip-dark-small.svg"><source media="(max-width: 640px)" srcset="assets/zip-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zip-dark.svg"><img src="assets/zip-light.svg" width="92%" align="middle" alt="Open the bag"></picture></summary>
 
-The useful part was attacking my own reward. One of five cheating strategies, padding the answer with trivial sums, scored higher than honest reasoning until I fixed how steps are counted.
+### [NanoReason](https://github.com/pixeLatedbLue/NanoReason)
+
+Phi-3-mini (3.8B), fine-tuned with QLoRA and GRPO. The reward re-computes every sum the model writes down, so invented working costs it points.
+
+Then I tried to cheat it, five different ways. An honest two-step answer earned 3.167. Padding with `1+1=2`, `2+2=4`, `3+3=6` earned 3.500. The rule I'd added to stop cheating was the new way to cheat. Fixed now.
+
+It also got worse at maths: 81.3% before training, 77.0% after, on all 1,319 GSM8K test questions. The repo says so.
+
+</details>
+
+<a href="https://github.com/pixeLatedbLue/Internal-Data-Leak-Risk-Detector">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/bag-leak-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/bag-leak-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bag-leak-dark.svg">
+  <img src="assets/bag-leak-light.svg" width="100%" alt="Data leak detector. 1,000 employees, all simulated. Watches a thousand people&#x27;s email and USB habits, pulls out the ten acting strange, and shows its reasons. Animated X-ray of the bag: a haystack with ten needles being found one by one.">
+</picture>
+</a>
+
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/zip-dark-small.svg"><source media="(max-width: 640px)" srcset="assets/zip-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zip-dark.svg"><img src="assets/zip-light.svg" width="92%" align="middle" alt="Open the bag"></picture></summary>
 
 ### [Data leak risk detector](https://github.com/pixeLatedbLue/Internal-Data-Leak-Risk-Detector)
 
 An Isolation Forest watches email and USB activity for 1,000 simulated employees and flags the unusual ones without labelled examples. SHAP explains what drove each flag.
 
-<a href="https://github.com/pixeLatedbLue/Internal-Data-Leak-Risk-Detector">
+Over 33 logged days, nearly the same ten people topped the list all March. Then the model retrained and picked out different ones.
+
+</details>
+
+<a href="https://github.com/pixeLatedbLue/Apexline">
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/dataleak-dark-small.svg">
-  <source media="(max-width: 640px)" srcset="assets/dataleak-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dataleak-dark.svg">
-  <img src="assets/dataleak-light.svg" width="100%" alt="Animation: 1,000 stars, one per simulated employee, over 33 logged days. Each day the ten most unusual people light up as a constellation. It hardly changes through March, then the model retrains and different people appear in April.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/bag-apex-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/bag-apex-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bag-apex-dark.svg">
+  <img src="assets/bag-apex-light.svg" width="100%" alt="Apexline. Driverless racing stack, ros 2. Finds the cones, draws the map, picks the line, drives itself. Simulation only, so the walls have forgiven it. Animated X-ray of the bag: a race car with spinning wheels and an empty seat.">
 </picture>
 </a>
 
-<sub>Each star is one person. The constellation is almost the same all March, then the model retrains and picks out different people.</sub>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/zip-dark-small.svg"><source media="(max-width: 640px)" srcset="assets/zip-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zip-dark.svg"><img src="assets/zip-light.svg" width="92%" align="middle" alt="Open the bag"></picture></summary>
 
 ### [Apexline](https://github.com/pixeLatedbLue/Apexline)
 
 A driverless racing stack in ROS 2: it finds cones, maps the track, plans a path and drives it in Gazebo. It has only run in simulation, using a simulator from my Formula Student team.
 
-<a href="https://github.com/pixeLatedbLue/Apexline">
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/apexline-dark-small.svg">
-  <source media="(max-width: 640px)" srcset="assets/apexline-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/apexline-dark.svg">
-  <img src="assets/apexline-light.svg" width="100%" alt="Animation: a comet laps a 450 metre race track along the computed racing line in real time, 28.9 seconds a lap. The cones brighten as it reaches them.">
-</picture>
-</a>
+Best bug: the cone map came out smeared, because the car placed every cone using where it was *now*, not where it was when it took the photo. It forgot it was moving. Fixing that and two calibration errors cut the simulated position error from 0.74 m to 0.03 m.
 
-<sub>The comet follows the racing line Apexline computes for this 450 m test track, at the speeds it computes.</sub>
-
-One bug worth telling: the cone map was smeared because each detection was placed using the car's latest position, not where the car was when the photo was taken. Fixing that and two calibration errors cut the simulated position error from 0.74 m to 0.03 m.
-
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/drift2-dark-small.svg">
-  <source media="(max-width: 640px)" srcset="assets/drift2-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/drift2-dark.svg">
-  <img src="assets/drift2-light.svg" width="100%" alt="">
-</picture>
-
-## Also
+</details>
 
 <a href="https://github.com/pixeLatedbLue/Monopoly-3D">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dice-dark.svg">
-  <img src="assets/dice-light.svg" width="300" align="right" alt="Animation: two dice tumbling in space.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/bag-mono-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/bag-mono-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bag-mono-dark.svg">
+  <img src="assets/bag-mono-light.svg" width="100%" alt="Monopoly 3D. 2 to 8 players, one link. Ends friendships from any browser. The server checks every move, so you can&#x27;t even blame cheating. Animated X-ray of the bag: two tumbling dice, cash and toy houses.">
 </picture>
 </a>
 
-- [Monopoly 3D](https://github.com/pixeLatedbLue/Monopoly-3D) runs in the browser for 2 to 8 friends who join from one link.
-- I've solved over 1,100 problems on [CodeChef](https://www.codechef.com/users/naval286).
-- Some of my other work is private too. Ask me about it.
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/zip-dark-small.svg"><source media="(max-width: 640px)" srcset="assets/zip-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zip-dark.svg"><img src="assets/zip-light.svg" width="92%" align="middle" alt="Open the bag"></picture></summary>
 
-I mostly write Python (PyTorch, scikit-learn, ROS 2), with C++, Java and TypeScript when the job needs them.
+### [Monopoly 3D](https://github.com/pixeLatedbLue/Monopoly-3D)
 
-**[LinkedIn](https://www.linkedin.com/in/naval-agarwal-48b678205/)** or **navalag123@gmail.com**
+Runs in the browser for 2 to 8 friends who join from one link. The rules live on the server and every screen shows the same dice, so arguments are over before they start.
 
-<br clear="all">
+</details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/blackhole-dark-small.svg">
-  <source media="(max-width: 640px)" srcset="assets/blackhole-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/blackhole-dark.svg">
-  <img src="assets/blackhole-light.svg" width="100%" alt="Animation: a black hole with a bright, turning disc of gas around it.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/bag-lock-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/bag-lock-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bag-lock-dark.svg">
+  <img src="assets/bag-lock-light.svg" width="100%" alt="Nothing to declare. Private work. Patents and unpublished papers. It stays locked. Ask nicely and I might tell you. Animated X-ray of the bag: solid metal that spells NICE TRY.">
 </picture>
+
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/zip-lock-dark-small.svg"><source media="(max-width: 640px)" srcset="assets/zip-lock-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zip-lock-dark.svg"><img src="assets/zip-lock-light.svg" width="92%" align="middle" alt="Open the bag"></picture></summary>
+
+### Private work
+
+Some of my work is private because of patents and unpublished papers. Ask me about it: navalag123@gmail.com
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/exit-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/exit-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/exit-dark.svg">
+  <img src="assets/exit-light.svg" width="100%" alt="Exit sign: You may go. He&#x27;d rather you didn&#x27;t.">
+</picture>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/naval-agarwal-48b678205/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/go-linkedin-dark.svg"><img src="assets/go-linkedin-light.svg" width="32%" alt="LinkedIn"></picture></a> <a href="mailto:navalag123@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/go-email-dark.svg"><img src="assets/go-email-light.svg" width="32%" alt="Email"></picture></a> <a href="https://www.codechef.com/users/naval286"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/go-codechef-dark.svg"><img src="assets/go-codechef-light.svg" width="32%" alt="CodeChef"></picture></a>
+</p>
+
+<sub>The barcodes are real, scan one. The X-ray has two modes: switch GitHub between dark and light and look again.</sub>
