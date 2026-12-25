@@ -1,111 +1,54 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/hero-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/hero-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Naval Agarwal. I build programs that have to decide. The name sits inside a race track lined with blue and yellow cones while a small car follows the racing line.">
+</picture>
 
-# Naval Agarwal
+<sub>The line around my name is computed, not drawn: it's the minimum-curvature path through a 449 m test track from [Apexline](https://github.com/pixeLatedbLue/Apexline). The car laps it in real time, about 29 seconds.</sub>
 
-**CSE (AI/ML) · VIT Vellore** &nbsp;·&nbsp; **Autonomous software at Team Ojas Racing**
+I'm a third-year CSE (AI/ML) student at VIT Vellore. I like problems where a program has to make a call and being wrong costs something: which line to drive, which employee to flag, whether a model's working is real or made up.
 
-<br/>
+Most recently I was an AI/ML intern at Newgen Software, where I built a commission-calculation API in Java and Spring Boot.
 
-<img src="https://img.shields.io/badge/VIT_Vellore-CSE_(AI%2FML)-2563EB?style=flat-square&labelColor=0D1117" alt="VIT Vellore" />
-<img src="https://img.shields.io/badge/Team_Ojas_Racing-Formula_Student_Driverless-2563EB?style=flat-square&labelColor=0D1117" alt="Team Ojas Racing" />
-<img src="https://img.shields.io/badge/Mumbai-India-30363D?style=flat-square&labelColor=0D1117" alt="Mumbai, India" />
+## [NanoReason](https://github.com/pixeLatedbLue/NanoReason)
 
-<img src="https://img.shields.io/badge/CodeChef-Gold-30363D?style=flat-square&labelColor=0D1117&logo=codechef" alt="CodeChef Gold" />
-<img src="https://img.shields.io/badge/IEEE-VIT_Member-30363D?style=flat-square&labelColor=0D1117&logo=ieee" alt="ex - IEEE VIT Member" />
+I fine-tuned Phi-3-mini (3.8B) with QLoRA and GRPO, rewarding it for working that checks out and not only for the right answer. On all 1,319 GSM8K test questions it got worse, from 81.3% to 77.0%, and the repo says so.
 
-<br/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/nanoreason-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/nanoreason-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nanoreason-dark.svg">
+  <img src="assets/nanoreason-light.svg" width="100%" alt="One dot per question: 914 right both times, 158 right only before training, 102 right only after, 145 never right.">
+</picture>
 
-[About](#about) &nbsp;·&nbsp; [What I'm working on](#what-im-working-on) &nbsp;·&nbsp; [Selected projects](#selected-projects) &nbsp;·&nbsp; [Stack](#stack) &nbsp;·&nbsp; [Elsewhere](#elsewhere)
+The useful part was attacking my own reward. One of five cheating strategies, padding the answer with trivial sums, scored higher than honest reasoning until I fixed how steps are counted.
 
-</div>
+## [Data leak risk detector](https://github.com/pixeLatedbLue/Internal-Data-Leak-Risk-Detector)
 
----
+An Isolation Forest watches email and USB activity for 1,000 simulated employees and flags the unusual ones without labelled examples. SHAP explains what drove each flag.
 
-## About
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/dataleak-dark-small.svg">
+  <source media="(max-width: 640px)" srcset="assets/dataleak-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dataleak-dark.svg">
+  <img src="assets/dataleak-light.svg" width="100%" alt="One row per employee, one bar per run of days on the daily top-ten list. Ten people stay listed for most of March; after the model retrains on 1 April the list changes.">
+</picture>
 
-I'm a second-year CSE (AI/ML) student at VIT Vellore. Most of my time goes into the
-autonomous software for our Formula Student driverless car at **Team Ojas Racing** —
-the perception, planning and control that has to run in real time, on a real car,
-with nobody touching the wheel.
+<sub>One row per person who made the daily top ten in the logged 33 days.</sub>
 
-Away from the team I build a fairly wide mix of things: a few C++ decision engines, some security tooling, and the occasional web app.
-The common thread is that I like problems where the program has to actually *decide*
-something — pick a racing line, flag a risky user, choose which loan to pay off first —
-and where being wrong has a real cost.
+## [Apexline](https://github.com/pixeLatedbLue/Apexline)
 
-## What I'm working on
+A driverless racing stack in ROS 2: it finds cones, maps the track, plans a path and drives it in Gazebo. The track at the top of this page is one of its test tracks. It has only run in simulation, using a simulator from my Formula Student team.
 
-**Team Ojas Racing — Formula Student Driverless (EV).**
-Autonomous Software Developer, and Operations / CR on the side.
+My favourite bug: the cone map was smeared because each detection was placed using the car's latest position, not where the car was when the photo was taken. Fixing that and two calibration errors cut the simulated position error from 0.74 m to 0.03 m.
 
-I work across the autonomy stack on a ROS2 Jazzy architecture: stereo depth from an
-Intel RealSense D435i fused with an SBG Ellipse N IMU for perception, the planning and
-control that turns that into steering and throttle, and getting all of it to run on a
-Jetson Orin Nano on the car. The interesting part isn't making it work once — it's
-making it correct enough to trust at speed.
+## Also
 
-## Currently learning
+- [Monopoly 3D](https://github.com/pixeLatedbLue/Monopoly-3D) runs in the browser for 2 to 8 friends who join from one link.
+- I've solved over 1,100 problems on [CodeChef](https://www.codechef.com/users/naval286).
+- Some of my work is private because of patents and unpublished papers. Ask me about it.
 
-Tighter sensor fusion and SLAM, getting perception to run faster on the Jetson
-(CUDA / TensorRT), and reinforcement learning for control rather than just for games.
+I mostly write Python (PyTorch, scikit-learn, ROS 2), with C++, Java and TypeScript when the job needs them.
 
-## Selected projects
-
-**Autonomy & robotics**
-
-- **[TOR27 — FSD Path Planning](https://github.com/pixeLatedbLue/TOR27_PathPlanning_v0)** · `Python`
-  A path-planning pipeline for the driverless car, with a live viewer so you can watch it
-  think. It maps the track from cone detections, plans a line through it, and drives all
-  four Formula Student missions — acceleration, skidpad, autocross and trackdrive. It also
-  models the safety side: the AS state machine, the ASMS / RES / R2D arming sequence, and
-  emergency braking. Still being validated on hardware, so it's honestly work in progress.
-
-- **[SBG Ellipse N IMU nodes](https://github.com/pixeLatedbLue/sbgSystems-Ellipse-N-IMU)** · `Python · ROS`
-  Three ROS nodes — publisher, processing and telemetry — for the SBG Ellipse N IMU that
-  feeds the car's autonomous stack.
-
-**ML & AI research**
-
-- **[ML-Assisted Adaptive Cache](https://github.com/pixeLatedbLue/ML-Assisted-Adaptive-Cache-Register-)** · `ML · Systems`
-  Most CPUs run one fixed cache configuration no matter what the program is doing. This is
-  an attempt to learn the workload instead — watch hit/miss rate, IPC and memory access
-  frequency at runtime, then predict a better cache configuration for the current phase.
-
-**Web & tools**
-
-- **[CodeLens](https://codective-sand.vercel.app)** · `TypeScript · Next.js` · [source](https://github.com/pixeLatedbLue/Codective)
-  Paste a GitHub repo URL and get a code-quality score with a breakdown — complexity,
-  maintainability, style and bug safety — across 15+ languages. Live on Vercel.
-
-**Security**
-
-- **[Insider Fraud Detection](https://github.com/pixeLatedbLue/InsiderThreatRiskDetector)** · `Python`
-  Endpoint and network monitoring for insider risk: device discovery, per-device traffic,
-  USB events and remote agents, feeding an Isolation Forest model that scores users — and
-  uses SHAP to explain *why* someone got flagged, including Big-Five behavioural signals.
-  All of it behind a dashboard.
-
-**Systems & embedded**
-
-- **[Adaptive Loan Repayment Scheduler](https://github.com/pixeLatedbLue/Adaptive-Loan-Payment-Scheduler)** · `C++`
-  Give it a set of loans and a monthly budget; it recomputes repayment priority every
-  cycle from interest, tenure and balance, and returns the cheapest order to clear them.
-
-- **[Tremor Stabilization Device](https://github.com/pixeLatedbLue/Tremor-Stabilization-Device-)** · `C++ · Arduino`
-  An assistive device that keeps a spoon or brush steady for people with Parkinson's or
-  essential tremor. An MPU6050 reads the tremor, an Arduino Nano classifies it, and a
-  servo applies counterforce in real time.
-
-## Stack
-
-| | |
-|---|---|
-| **Languages** | Python · C++ · TypeScript / JavaScript · C |
-| **ML / AI** | PyTorch · scikit-learn · Isolation Forest · SHAP · RL (DQN) · LLM evaluation |
-| **Robotics & embedded** | ROS2 Jazzy · Gazebo · Jetson Orin Nano · Intel RealSense D435i · SBG Ellipse IMU · Arduino |
-| **Web** | Next.js · React · Tailwind · Node / Express · Vercel |
-| **Tools** | Linux · Git |
-
-## Elsewhere
-
-Reach me on **[LinkedIn](https://www.linkedin.com/in/naval-agarwal-48b678205/)** or at **navalag123@gmail.com**.
+**[LinkedIn](https://www.linkedin.com/in/naval-agarwal-48b678205/)** or **navalag123@gmail.com**
